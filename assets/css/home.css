@@ -1,4 +1,4 @@
-/* Layout: Jon Barron academic template — one centered 880px column, centered name,
+/* Layout: Jon Barron academic template — one centered 980px column, centered name,
    bio beside a photo, then flat sections of image-left / text-right rows. */
 :root {
   --bg: #ffffff;
@@ -9,9 +9,9 @@
   --highlight: #ffffd0;
   --thumb-bg: transparent;
   --font: 'Lato', Verdana, Helvetica, sans-serif;
-  --text: 14px;
-  --h2: 22px;
-  --name: 32px;
+  --text: 16px;
+  --h2: 25px;
+  --name: 36px;
 }
 
 body {
@@ -23,7 +23,7 @@ body {
   line-height: normal;
 }
 .page {
-  max-width: 880px;
+  max-width: 980px;
   margin: 0 auto;
   padding-block: 8px;
   padding-left: 16px;
@@ -75,12 +75,12 @@ h2 {
 .exp .item-info { flex: 0 0 80%; }
 .pub .item-thumb { flex: 0 0 22%; }
 .pub .item-info { flex: 0 0 78%; }
-.item-thumb img { display: block; max-width: 100%; max-height: 130px; height: auto; object-fit: contain; background: var(--thumb-bg); }
+.item-thumb img { display: block; max-width: 100%; max-height: 150px; height: auto; object-fit: contain; background: var(--thumb-bg); }
 .item-info p { margin: 10px 0 0; }
 .papertitle { text-wrap: pretty; }
 .papertitle { font-weight: 700; }
 .venue { color: var(--venue); font-weight: 700; font-style: italic; }
-.legend { margin: 10px 0 0; font-size: 12px; }
+.legend { margin: 10px 0 0; font-size: 14px; }
 .legend .mark { background: var(--highlight); }
 
 .plain-list { margin: 14px 0 0; padding-left: 40px; }
